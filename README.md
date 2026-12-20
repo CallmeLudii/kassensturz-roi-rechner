@@ -6,7 +6,7 @@
 
 **[Live-Rechner öffnen](https://callmeludii.github.io/kassensturz-roi-rechner/#rechner)** · [Fallstudie](docs/FALLSTUDIE.md) · [Bedienungsanleitung](docs/BEDIENUNG.md) · [Bauanleitung](docs/BAUANLEITUNG.md)
 
-![JavaScript](https://img.shields.io/badge/JavaScript-Rechenkern-141414?logo=javascript&logoColor=F7DF1E) ![Python](https://img.shields.io/badge/Python-Build_%26_Vergleich-00658F?logo=python&logoColor=white) ![GitHub Pages](https://img.shields.io/badge/GitHub_Pages-Live--Demo-0093D0?logo=github&logoColor=white) ![Lizenz](https://img.shields.io/badge/Lizenz-MIT-141414)
+![JavaScript](https://img.shields.io/badge/JavaScript-Rechenkern-141414?logo=javascript&logoColor=F7DF1E) ![Python](https://img.shields.io/badge/Python-Build_%26_Vergleich-00658F?logo=python&logoColor=white) ![GitHub Pages](https://img.shields.io/badge/GitHub_Pages-Live--Demo-0093D0?logo=github&logoColor=white)
 
 *English summary: A browser-based payback calculator for AI and automation projects. It models time savings, maintenance and operating costs, then shows payback and projected net benefit after 12 and 36 months. The three demo scenarios use synthetic inputs.*
 
@@ -66,6 +66,6 @@ python core/test_vergleich.py
 | [Build](build.py) | Erzeugt die veröffentlichte HTML-Seite aus Template, Kern, Beispielen, Schrift und Grafik |
 | [Design](DESIGN.md) | Gestaltungsentscheidungen für den Rasterdruck-Look und die interaktiven Zustände |
 
-## Gestaltung und Lizenz
+## Gestaltung und Nutzungsrechte
 
-Eigenprojekt von **Erik Rusert-Beck**. Der Code steht unter der [MIT-Lizenz](LICENSE). Das Repo enthält KI-generierte Illustrationen für das Frontend und für die GitHub-Präsentation. Herkunft und Eingaben der Projektmotive sind in [den Asset-Notizen](assets/PROMPTS.md) dokumentiert. Die Schriftdateien stehen jeweils unter der SIL Open Font License. [League Gothic](assets/fonts/OFL-League-Gothic.txt) · [Source Serif 4](assets/fonts/OFL-Source-Serif-4.txt)
+Eigenprojekt von **Erik Rusert-Beck**. Für dieses Showcase wird keine Open-Source-Lizenz angeboten. Das Repo enthält KI-generierte Illustrationen für das Frontend und für die GitHub-Präsentation. Herkunft und Eingaben der Projektmotive sind in [den Asset-Notizen](assets/PROMPTS.md) dokumentiert. Die Schriftdateien stehen jeweils unter der SIL Open Font License. [League Gothic](assets/fonts/OFL-League-Gothic.txt) · [Source Serif 4](assets/fonts/OFL-Source-Serif-4.txt)
