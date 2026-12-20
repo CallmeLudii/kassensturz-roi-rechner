@@ -1,0 +1,24 @@
+{
+  "hinweis": "Alle Werte sind synthetische Beispielwerte (Annahme), keine gemessenen Branchen-Benchmarks. Sie dienen nur zum schnellen Ausprobieren des Rechners.",
+  "ampel": { "gruen_bis_monate": 6, "gelb_bis_monate": 14, "quelle": "Projektannahme" },
+  "szenarien": [
+    {
+      "id": "rechnungspruefung",
+      "name": "Rechnungsprüfung",
+      "beschreibung": "Eingangsrechnungen automatisch vorprüfen",
+      "eingaben": { "vorgaenge_pro_monat": 400, "minuten_pro_vorgang": 6, "stundensatz": 45, "setup_einmalig": 3000, "kosten_monat": 40, "automatisierungsgrad": 70, "wartung_min_woche": 30 }
+    },
+    {
+      "id": "support-tickets",
+      "name": "Support-Tickets",
+      "beschreibung": "Standardanfragen vorsortieren und beantworten",
+      "eingaben": { "vorgaenge_pro_monat": 1200, "minuten_pro_vorgang": 4, "stundensatz": 38, "setup_einmalig": 8000, "kosten_monat": 250, "automatisierungsgrad": 50, "wartung_min_woche": 60 }
+    },
+    {
+      "id": "angebotserstellung",
+      "name": "Angebotserstellung",
+      "beschreibung": "Angebote aus Anfragen vorbereiten",
+      "eingaben": { "vorgaenge_pro_monat": 60, "minuten_pro_vorgang": 45, "stundensatz": 70, "setup_einmalig": 12000, "kosten_monat": 120, "automatisierungsgrad": 40, "wartung_min_woche": 90 }
+    }
+  ]
+}
